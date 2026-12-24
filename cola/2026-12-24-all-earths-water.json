@@ -1,0 +1,19 @@
+{
+  "archivo": "aerovivid-2026-12-24-all-earths-water.mp4",
+  "titulo": "All of Earth's Water Fits in This Ball",
+  "descripcion": "Every ocean, all the ice, even the water in you: one ball just 860 miles wide. Now look at the part we actually live on.",
+  "etiquetas": ["#earth", "#water", "#space", "#science"],
+  "fuentes": [
+    "https://www.usgs.gov/media/images/all-earths-water-a-single-sphere",
+    "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "datos": [
+    "All of Earth's water: sphere about 860 miles (1,385 km) wide (USGS)",
+    "About 97% of it is ocean (USGS)",
+    "Fresh water in lakes and rivers: sphere about 35 miles (56 km) wide (USGS)",
+    "Most of the water people need every day comes from lakes and rivers (USGS)",
+    "The Moon could hold 15 of the big balls by volume (own calculation: 15.8, from USGS and NASA diameters)"
+  ],
+  "estado": "pendiente"
+}

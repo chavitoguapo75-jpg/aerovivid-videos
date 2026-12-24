@@ -1,0 +1,512 @@
+[
+    {
+        "frase":  1,
+        "palabra":  "All",
+        "inicio":  0.0,
+        "fin":  0.16
+    },
+    {
+        "frase":  1,
+        "palabra":  "of",
+        "inicio":  0.16,
+        "fin":  0.26
+    },
+    {
+        "frase":  1,
+        "palabra":  "Earth\u0027s",
+        "inicio":  0.26,
+        "fin":  0.58
+    },
+    {
+        "frase":  1,
+        "palabra":  "water",
+        "inicio":  0.58,
+        "fin":  0.97
+    },
+    {
+        "frase":  1,
+        "palabra":  "fits",
+        "inicio":  0.97,
+        "fin":  1.29
+    },
+    {
+        "frase":  1,
+        "palabra":  "in",
+        "inicio":  1.29,
+        "fin":  1.49
+    },
+    {
+        "frase":  1,
+        "palabra":  "this",
+        "inicio":  1.49,
+        "fin":  1.66
+    },
+    {
+        "frase":  1,
+        "palabra":  "ball",
+        "inicio":  1.66,
+        "fin":  2.07
+    },
+    {
+        "frase":  2,
+        "palabra":  "Every",
+        "inicio":  2.292,
+        "fin":  2.672
+    },
+    {
+        "frase":  2,
+        "palabra":  "ocean",
+        "inicio":  2.672,
+        "fin":  3.192
+    },
+    {
+        "frase":  2,
+        "palabra":  "All",
+        "inicio":  3.322,
+        "fin":  3.532
+    },
+    {
+        "frase":  2,
+        "palabra":  "the",
+        "inicio":  3.532,
+        "fin":  3.702
+    },
+    {
+        "frase":  2,
+        "palabra":  "ice",
+        "inicio":  3.702,
+        "fin":  4.202
+    },
+    {
+        "frase":  2,
+        "palabra":  "Even",
+        "inicio":  4.422,
+        "fin":  4.722
+    },
+    {
+        "frase":  2,
+        "palabra":  "the",
+        "inicio":  4.722,
+        "fin":  4.802
+    },
+    {
+        "frase":  2,
+        "palabra":  "water",
+        "inicio":  4.802,
+        "fin":  5.112
+    },
+    {
+        "frase":  2,
+        "palabra":  "in",
+        "inicio":  5.112,
+        "fin":  5.222
+    },
+    {
+        "frase":  2,
+        "palabra":  "you",
+        "inicio":  5.222,
+        "fin":  5.512
+    },
+    {
+        "frase":  3,
+        "palabra":  "Peel",
+        "inicio":  5.74,
+        "fin":  5.95
+    },
+    {
+        "frase":  3,
+        "palabra":  "it",
+        "inicio":  5.95,
+        "fin":  6.03
+    },
+    {
+        "frase":  3,
+        "palabra":  "off",
+        "inicio":  6.03,
+        "fin":  6.51
+    },
+    {
+        "frase":  3,
+        "palabra":  "and",
+        "inicio":  6.58,
+        "fin":  6.73
+    },
+    {
+        "frase":  3,
+        "palabra":  "our",
+        "inicio":  6.73,
+        "fin":  6.83
+    },
+    {
+        "frase":  3,
+        "palabra":  "planet",
+        "inicio":  6.83,
+        "fin":  7.21
+    },
+    {
+        "frase":  3,
+        "palabra":  "goes",
+        "inicio":  7.21,
+        "fin":  7.46
+    },
+    {
+        "frase":  3,
+        "palabra":  "bone",
+        "inicio":  7.46,
+        "fin":  7.75
+    },
+    {
+        "frase":  3,
+        "palabra":  "dry",
+        "inicio":  7.75,
+        "fin":  8.18
+    },
+    {
+        "frase":  4,
+        "palabra":  "Just",
+        "inicio":  8.41,
+        "fin":  8.62
+    },
+    {
+        "frase":  4,
+        "palabra":  "eight",
+        "inicio":  8.62,
+        "fin":  8.83
+    },
+    {
+        "frase":  4,
+        "palabra":  "hundred",
+        "inicio":  8.83,
+        "fin":  9.17
+    },
+    {
+        "frase":  4,
+        "palabra":  "sixty",
+        "inicio":  9.17,
+        "fin":  9.55
+    },
+    {
+        "frase":  4,
+        "palabra":  "miles",
+        "inicio":  9.55,
+        "fin":  9.90
+    },
+    {
+        "frase":  4,
+        "palabra":  "wide",
+        "inicio":  9.90,
+        "fin":  10.34
+    },
+    {
+        "frase":  5,
+        "palabra":  "The",
+        "inicio":  10.597,
+        "fin":  10.687
+    },
+    {
+        "frase":  5,
+        "palabra":  "Moon",
+        "inicio":  10.687,
+        "fin":  11.057
+    },
+    {
+        "frase":  5,
+        "palabra":  "could",
+        "inicio":  11.057,
+        "fin":  11.207
+    },
+    {
+        "frase":  5,
+        "palabra":  "hold",
+        "inicio":  11.207,
+        "fin":  11.617
+    },
+    {
+        "frase":  5,
+        "palabra":  "fifteen",
+        "inicio":  11.617,
+        "fin":  12.327
+    },
+    {
+        "frase":  5,
+        "palabra":  "of",
+        "inicio":  12.327,
+        "fin":  12.487
+    },
+    {
+        "frase":  5,
+        "palabra":  "them",
+        "inicio":  12.487,
+        "fin":  12.827
+    },
+    {
+        "frase":  6,
+        "palabra":  "But",
+        "inicio":  13.078,
+        "fin":  13.218
+    },
+    {
+        "frase":  6,
+        "palabra":  "ninety",
+        "inicio":  13.218,
+        "fin":  13.538
+    },
+    {
+        "frase":  6,
+        "palabra":  "seven",
+        "inicio":  13.538,
+        "fin":  13.838
+    },
+    {
+        "frase":  6,
+        "palabra":  "percent",
+        "inicio":  13.838,
+        "fin":  14.188
+    },
+    {
+        "frase":  6,
+        "palabra":  "of",
+        "inicio":  14.188,
+        "fin":  14.278
+    },
+    {
+        "frase":  6,
+        "palabra":  "it",
+        "inicio":  14.278,
+        "fin":  14.478
+    },
+    {
+        "frase":  6,
+        "palabra":  "is",
+        "inicio":  14.498,
+        "fin":  14.678
+    },
+    {
+        "frase":  6,
+        "palabra":  "ocean",
+        "inicio":  14.678,
+        "fin":  15.178
+    },
+    {
+        "frase":  7,
+        "palabra":  "So",
+        "inicio":  15.431,
+        "fin":  15.581
+    },
+    {
+        "frase":  7,
+        "palabra":  "keep",
+        "inicio":  15.581,
+        "fin":  15.841
+    },
+    {
+        "frase":  7,
+        "palabra":  "only",
+        "inicio":  15.861,
+        "fin":  16.201
+    },
+    {
+        "frase":  7,
+        "palabra":  "the",
+        "inicio":  16.201,
+        "fin":  16.321
+    },
+    {
+        "frase":  7,
+        "palabra":  "fresh",
+        "inicio":  16.321,
+        "fin":  16.641
+    },
+    {
+        "frase":  7,
+        "palabra":  "lakes",
+        "inicio":  16.641,
+        "fin":  16.971
+    },
+    {
+        "frase":  7,
+        "palabra":  "and",
+        "inicio":  16.971,
+        "fin":  17.151
+    },
+    {
+        "frase":  7,
+        "palabra":  "rivers",
+        "inicio":  17.151,
+        "fin":  17.651
+    },
+    {
+        "frase":  8,
+        "palabra":  "And",
+        "inicio":  17.988,
+        "fin":  18.298
+    },
+    {
+        "frase":  8,
+        "palabra":  "you",
+        "inicio":  18.298,
+        "fin":  18.568
+    },
+    {
+        "frase":  8,
+        "palabra":  "get",
+        "inicio":  18.568,
+        "fin":  19.028
+    },
+    {
+        "frase":  8,
+        "palabra":  "this",
+        "inicio":  19.358,
+        "fin":  19.828
+    },
+    {
+        "frase":  9,
+        "palabra":  "Thirty",
+        "inicio":  20.236,
+        "fin":  20.486
+    },
+    {
+        "frase":  9,
+        "palabra":  "five",
+        "inicio":  20.486,
+        "fin":  20.766
+    },
+    {
+        "frase":  9,
+        "palabra":  "miles",
+        "inicio":  20.766,
+        "fin":  21.146
+    },
+    {
+        "frase":  9,
+        "palabra":  "wide",
+        "inicio":  21.146,
+        "fin":  21.596
+    },
+    {
+        "frase":  10,
+        "palabra":  "Most",
+        "inicio":  21.874,
+        "fin":  22.104
+    },
+    {
+        "frase":  10,
+        "palabra":  "of",
+        "inicio":  22.104,
+        "fin":  22.194
+    },
+    {
+        "frase":  10,
+        "palabra":  "the",
+        "inicio":  22.194,
+        "fin":  22.274
+    },
+    {
+        "frase":  10,
+        "palabra":  "water",
+        "inicio":  22.274,
+        "fin":  22.594
+    },
+    {
+        "frase":  10,
+        "palabra":  "we",
+        "inicio":  22.594,
+        "fin":  22.704
+    },
+    {
+        "frase":  10,
+        "palabra":  "need",
+        "inicio":  22.704,
+        "fin":  22.904
+    },
+    {
+        "frase":  10,
+        "palabra":  "every",
+        "inicio":  22.904,
+        "fin":  23.184
+    },
+    {
+        "frase":  10,
+        "palabra":  "day",
+        "inicio":  23.184,
+        "fin":  23.424
+    },
+    {
+        "frase":  10,
+        "palabra":  "comes",
+        "inicio":  23.424,
+        "fin":  23.724
+    },
+    {
+        "frase":  10,
+        "palabra":  "from",
+        "inicio":  23.724,
+        "fin":  23.884
+    },
+    {
+        "frase":  10,
+        "palabra":  "that",
+        "inicio":  23.884,
+        "fin":  24.064
+    },
+    {
+        "frase":  10,
+        "palabra":  "tiny",
+        "inicio":  24.064,
+        "fin":  24.394
+    },
+    {
+        "frase":  10,
+        "palabra":  "drop",
+        "inicio":  24.394,
+        "fin":  24.764
+    },
+    {
+        "frase":  11,
+        "palabra":  "Big",
+        "inicio":  25.04,
+        "fin":  25.16
+    },
+    {
+        "frase":  11,
+        "palabra":  "ball",
+        "inicio":  25.25,
+        "fin":  25.82
+    },
+    {
+        "frase":  11,
+        "palabra":  "But",
+        "inicio":  25.89,
+        "fin":  26.04
+    },
+    {
+        "frase":  11,
+        "palabra":  "we",
+        "inicio":  26.04,
+        "fin":  26.15
+    },
+    {
+        "frase":  11,
+        "palabra":  "live",
+        "inicio":  26.15,
+        "fin":  26.40
+    },
+    {
+        "frase":  11,
+        "palabra":  "off",
+        "inicio":  26.40,
+        "fin":  26.58
+    },
+    {
+        "frase":  11,
+        "palabra":  "the",
+        "inicio":  26.61,
+        "fin":  26.69
+    },
+    {
+        "frase":  11,
+        "palabra":  "drop",
+        "inicio":  26.69,
+        "fin":  27.02
+    }
+]
