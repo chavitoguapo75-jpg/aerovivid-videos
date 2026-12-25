@@ -1,0 +1,518 @@
+[
+{
+"frase": 1,
+"palabra": "What",
+"inicio": 0.019,
+"fin": 0.154
+},
+{
+"frase": 1,
+"palabra": "happens",
+"inicio": 0.154,
+"fin": 0.587
+},
+{
+"frase": 1,
+"palabra": "if",
+"inicio": 0.587,
+"fin": 0.721
+},
+{
+"frase": 1,
+"palabra": "lightning",
+"inicio": 0.721,
+"fin": 1.154
+},
+{
+"frase": 1,
+"palabra": "hits",
+"inicio": 1.154,
+"fin": 1.452
+},
+{
+"frase": 1,
+"palabra": "you",
+"inicio": 1.452,
+"fin": 1.654
+},
+{
+"frase": 2,
+"palabra": "Well",
+"inicio": 1.902,
+"fin": 2.171
+},
+{
+"frase": 2,
+"palabra": "congratulations",
+"inicio": 2.171,
+"fin": 3.354
+},
+{
+"frase": 2,
+"palabra": "That's",
+"inicio": 3.383,
+"fin": 3.662
+},
+{
+"frase": 2,
+"palabra": "one",
+"inicio": 3.662,
+"fin": 3.892
+},
+{
+"frase": 2,
+"palabra": "in",
+"inicio": 3.892,
+"fin": 4.046
+},
+{
+"frase": 2,
+"palabra": "fifteen",
+"inicio": 4.046,
+"fin": 4.585
+},
+{
+"frase": 2,
+"palabra": "thousand",
+"inicio": 4.585,
+"fin": 5.152
+},
+{
+"frase": 3,
+"palabra": "The",
+"inicio": 5.368,
+"fin": 5.542
+},
+{
+"frase": 3,
+"palabra": "air",
+"inicio": 5.542,
+"fin": 5.734
+},
+{
+"frase": 3,
+"palabra": "it",
+"inicio": 5.734,
+"fin": 5.849
+},
+{
+"frase": 3,
+"palabra": "touches",
+"inicio": 5.849,
+"fin": 6.32
+},
+{
+"frase": 3,
+"palabra": "gets",
+"inicio": 6.32,
+"fin": 6.551
+},
+{
+"frase": 3,
+"palabra": "five",
+"inicio": 6.551,
+"fin": 6.897
+},
+{
+"frase": 3,
+"palabra": "times",
+"inicio": 6.897,
+"fin": 7.205
+},
+{
+"frase": 3,
+"palabra": "hotter",
+"inicio": 7.205,
+"fin": 7.618
+},
+{
+"frase": 3,
+"palabra": "than",
+"inicio": 7.618,
+"fin": 7.753
+},
+{
+"frase": 3,
+"palabra": "the",
+"inicio": 7.753,
+"fin": 7.83
+},
+{
+"frase": 3,
+"palabra": "surface",
+"inicio": 7.83,
+"fin": 8.234
+},
+{
+"frase": 3,
+"palabra": "of",
+"inicio": 8.234,
+"fin": 8.349
+},
+{
+"frase": 3,
+"palabra": "the",
+"inicio": 8.349,
+"fin": 8.455
+},
+{
+"frase": 3,
+"palabra": "Sun",
+"inicio": 8.455,
+"fin": 8.811
+},
+{
+"frase": 4,
+"palabra": "But",
+"inicio": 9.026,
+"fin": 9.189
+},
+{
+"frase": 4,
+"palabra": "part",
+"inicio": 9.189,
+"fin": 9.449
+},
+{
+"frase": 4,
+"palabra": "of",
+"inicio": 9.449,
+"fin": 9.536
+},
+{
+"frase": 4,
+"palabra": "the",
+"inicio": 9.536,
+"fin": 9.622
+},
+{
+"frase": 4,
+"palabra": "bolt",
+"inicio": 9.622,
+"fin": 10.074
+},
+{
+"frase": 4,
+"palabra": "just",
+"inicio": 10.074,
+"fin": 10.257
+},
+{
+"frase": 4,
+"palabra": "slides",
+"inicio": 10.257,
+"fin": 10.738
+},
+{
+"frase": 4,
+"palabra": "over",
+"inicio": 10.738,
+"fin": 10.968
+},
+{
+"frase": 4,
+"palabra": "your",
+"inicio": 10.968,
+"fin": 11.122
+},
+{
+"frase": 4,
+"palabra": "skin",
+"inicio": 11.122,
+"fin": 11.564
+},
+{
+"frase": 5,
+"palabra": "Your",
+"inicio": 11.772,
+"fin": 11.965
+},
+{
+"frase": 5,
+"palabra": "sweat",
+"inicio": 11.965,
+"fin": 12.359
+},
+{
+"frase": 5,
+"palabra": "turns",
+"inicio": 12.359,
+"fin": 12.647
+},
+{
+"frase": 5,
+"palabra": "to",
+"inicio": 12.647,
+"fin": 12.772
+},
+{
+"frase": 5,
+"palabra": "steam",
+"inicio": 12.772,
+"fin": 13.272
+},
+{
+"frase": 5,
+"palabra": "and",
+"inicio": 13.311,
+"fin": 13.455
+},
+{
+"frase": 5,
+"palabra": "your",
+"inicio": 13.455,
+"fin": 13.609
+},
+{
+"frase": 5,
+"palabra": "shoes",
+"inicio": 13.609,
+"fin": 13.897
+},
+{
+"frase": 5,
+"palabra": "can",
+"inicio": 13.897,
+"fin": 14.051
+},
+{
+"frase": 5,
+"palabra": "fly",
+"inicio": 14.051,
+"fin": 14.292
+},
+{
+"frase": 5,
+"palabra": "right",
+"inicio": 14.292,
+"fin": 14.59
+},
+{
+"frase": 5,
+"palabra": "off",
+"inicio": 14.59,
+"fin": 14.83
+},
+{
+"frase": 6,
+"palabra": "You",
+"inicio": 15.083,
+"fin": 15.198
+},
+{
+"frase": 6,
+"palabra": "might",
+"inicio": 15.198,
+"fin": 15.429
+},
+{
+"frase": 6,
+"palabra": "even",
+"inicio": 15.429,
+"fin": 15.717
+},
+{
+"frase": 6,
+"palabra": "get",
+"inicio": 15.717,
+"fin": 15.852
+},
+{
+"frase": 6,
+"palabra": "a",
+"inicio": 15.852,
+"fin": 15.919
+},
+{
+"frase": 6,
+"palabra": "free",
+"inicio": 15.919,
+"fin": 16.15
+},
+{
+"frase": 6,
+"palabra": "tattoo",
+"inicio": 16.15,
+"fin": 16.756
+},
+{
+"frase": 7,
+"palabra": "And",
+"inicio": 17.008,
+"fin": 17.191
+},
+{
+"frase": 7,
+"palabra": "nine",
+"inicio": 17.191,
+"fin": 17.469
+},
+{
+"frase": 7,
+"palabra": "out",
+"inicio": 17.469,
+"fin": 17.556
+},
+{
+"frase": 7,
+"palabra": "of",
+"inicio": 17.556,
+"fin": 17.643
+},
+{
+"frase": 7,
+"palabra": "ten",
+"inicio": 17.643,
+"fin": 17.883
+},
+{
+"frase": 7,
+"palabra": "people",
+"inicio": 17.883,
+"fin": 18.21
+},
+{
+"frase": 7,
+"palabra": "survive",
+"inicio": 18.21,
+"fin": 18.806
+},
+{
+"frase": 8,
+"palabra": "One",
+"inicio": 19.065,
+"fin": 19.228
+},
+{
+"frase": 8,
+"palabra": "park",
+"inicio": 19.228,
+"fin": 19.536
+},
+{
+"frase": 8,
+"palabra": "ranger",
+"inicio": 19.536,
+"fin": 19.92
+},
+{
+"frase": 8,
+"palabra": "got",
+"inicio": 19.92,
+"fin": 20.103
+},
+{
+"frase": 8,
+"palabra": "hit",
+"inicio": 20.103,
+"fin": 20.315
+},
+{
+"frase": 8,
+"palabra": "seven",
+"inicio": 20.315,
+"fin": 20.68
+},
+{
+"frase": 8,
+"palabra": "times",
+"inicio": 20.68,
+"fin": 21.343
+},
+{
+"frase": 9,
+"palabra": "Once",
+"inicio": 21.694,
+"fin": 22.242
+},
+{
+"frase": 9,
+"palabra": "while",
+"inicio": 22.405,
+"fin": 22.694
+},
+{
+"frase": 9,
+"palabra": "he",
+"inicio": 22.694,
+"fin": 22.838
+},
+{
+"frase": 9,
+"palabra": "was",
+"inicio": 22.838,
+"fin": 22.992
+},
+{
+"frase": 9,
+"palabra": "inside",
+"inicio": 22.992,
+"fin": 23.578
+},
+{
+"frase": 10,
+"palabra": "So",
+"inicio": 23.907,
+"fin": 24.167
+},
+{
+"frase": 10,
+"palabra": "when",
+"inicio": 24.167,
+"fin": 24.321
+},
+{
+"frase": 10,
+"palabra": "you",
+"inicio": 24.321,
+"fin": 24.436
+},
+{
+"frase": 10,
+"palabra": "hear",
+"inicio": 24.436,
+"fin": 24.715
+},
+{
+"frase": 10,
+"palabra": "thunder",
+"inicio": 24.715,
+"fin": 25.301
+},
+{
+"frase": 10,
+"palabra": "go",
+"inicio": 25.321,
+"fin": 25.628
+},
+{
+"frase": 10,
+"palabra": "indoors",
+"inicio": 25.628,
+"fin": 26.234
+},
+{
+"frase": 10,
+"palabra": "Or",
+"inicio": 26.263,
+"fin": 26.484
+},
+{
+"frase": 10,
+"palabra": "you'll",
+"inicio": 26.484,
+"fin": 26.676
+},
+{
+"frase": 10,
+"palabra": "find",
+"inicio": 26.676,
+"fin": 27.003
+},
+{
+"frase": 10,
+"palabra": "out",
+"inicio": 27.003,
+"fin": 27.349
+}
+]

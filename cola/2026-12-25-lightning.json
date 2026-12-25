@@ -1,0 +1,24 @@
+{
+  "archivo": "aerovivid-2026-12-25-lightning.mp4",
+  "titulo": "What Happens If Lightning Hits You?",
+  "descripcion": "No humans were harmed. This one is 3D, and he had a terrible day. When thunder roars, go indoors. Would you have guessed 9 out of 10 people survive? Many are left with lasting injuries. Facts: NWS/NOAA, TORRO, Guinness World Records.",
+  "etiquetas": ["#lightning", "#science", "#facts", "#weather"],
+  "fuentes": [
+    "https://www.weather.gov/safety/lightning-odds",
+    "https://www.weather.gov/safety/lightning-temperature",
+    "https://www.weather.gov/safety/lightning-struck",
+    "https://www.torro.org.uk/research/lightning/impacts",
+    "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932"
+  ],
+  "datos": [
+    "Lifetime odds of being struck in the U.S.: 1 in 15,300 (NWS)",
+    "Lightning heats the air it passes through to 50,000 F, 5 times hotter than the surface of the Sun (NWS)",
+    "In most direct strikes part of the current moves along and just over the skin: flashover (NWS)",
+    "Sweat can flash into steam inside tight footwear and blow it off (TORRO)",
+    "Fern-like temporary skin marks: Lichtenberg figures (TORRO)",
+    "About 10% of people struck are killed; 90% survive with various degrees of disability (NWS)",
+    "Park ranger struck seven times, once inside a guardhouse in 1972 (Guinness World Records)"
+  ],
+  "voz": "Chatterbox Turbo, voz masculina sintetica (referencia Kokoro am_fenrir)",
+  "estado": "pendiente"
+}
