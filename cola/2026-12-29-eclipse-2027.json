@@ -1,0 +1,25 @@
+{
+  "archivo": "aerovivid-2026-12-29-eclipse-2027.mp4",
+  "titulo": "This City Goes Dark at 1 PM. We Know the Date.",
+  "descripcion": "On August 2, 2027, the Moon's shadow crosses Spain, North Africa, Saudi Arabia, Yemen and Somalia. Near Luxor, Egypt, totality lasts more than 6 minutes, and no total eclipse will last this long again until 2114. Would you travel to see it? 3D animation: distances and Sun size are not to scale. Wear certified eclipse glasses until totality. Path data: Fred Espenak, NASA's GSFC. Images: NASA.",
+  "etiquetas": [
+    "#eclipse",
+    "#space",
+    "#egypt",
+    "#science"
+  ],
+  "fuentes": [
+    "https://eclipse.gsfc.nasa.gov/SEpath/SEpath2001/SE2027Aug02Tpath.html",
+    "https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html",
+    "https://eclipse.gsfc.nasa.gov/SEcat5/SE2101-2200.html"
+  ],
+  "datos": [
+    "Luxor: about 6 min 21 s, Tangier about 4 min 50 s, landing 3 min 06 s (own estimates from the NASA path table)",
+    "Path about 160 miles (258 km) wide in Egypt",
+    "Next longer total eclipse: June 3, 2114 (6 min 32 s)",
+    "1 PM assumes Egypt keeps summer time in 2027"
+  ],
+  "voz": "Chatterbox Turbo, voz femenina sintetica (referencia Kokoro af_heart)",
+  "avisos": "Musica y efectos originales",
+  "estado": "programado 2026-12-29 11:00 CDMX en YouTube, TikTok e Instagram (Aerovivid)"
+}
